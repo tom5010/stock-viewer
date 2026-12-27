@@ -1,0 +1,10 @@
+__pycache__/
+.streamlit/secrets.toml
+/app.py
+/stocktool/
+/pages_ui/
+/assets/
+/測試登記/
+/高手課程/
+/名單規則.toml
+/data/
